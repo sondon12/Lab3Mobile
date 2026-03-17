@@ -1,0 +1,139 @@
+<resources>
+    <string name="day_label">Day %1$d</string>
+    <string name="app_name">Daily Advice</string>
+    <string name="t1_title">Start your day with planning.</string>
+    <string name="t1_short">Write down 3 important tasks.</string>
+    <string name="t1_long">Take five minutes every morning to write down three key tasks you want to accomplish today.</string>
+
+    <string name="t2_title">Read 10 pages.</string>
+    <string name="t2_short">Dedicate time to reading.</string>
+    <string name="t2_long">Set aside time to read at least 10 pages of a useful or inspiring book.
+        This will enrich your vocabulary and develop your thinking.</string>
+
+    <string name="t3_title">Do some sports.</string>
+    <string name="t3_short">15 minutes of activity.</string>
+    <string name="t3_long">Spend 15 minutes on physical activity: exercises, jogging, or yoga.
+        Physical health is the foundation of productivity and a good mood.</string>
+
+    <string name="t4_title">Turn off notifications.</string>
+    <string name="t4_short">Digital detox for an hour.</string>
+    <string name="t4_long">Turn off notifications on your phone for at least an hour and fully immerse yourself in work or communication with loved ones.
+        Silence increases concentration.</string>
+
+    <string name="t5_title">Practice gratitude.</string>
+    <string name="t5_short">Write down what you are grateful for.</string>
+    <string name="t5_long">Write down three things you are grateful for today.
+        This practice shifts the brain from looking for problems to looking for joy and opportunities</string>
+
+    <string name="t6_title">Learn a new word.</string>
+    <string name="t6_short">Expand your vocabulary.</string>
+    <string name="t6_long">Learn the meaning of one new word (e.g., in English or professional slang) and try to use it in your speech today.</string>
+
+    <string name="t7_title">Spend time in nature.</string>
+    <string name="t7_short">A walk without gadgets.</string>
+    <string name="t7_long">Go outside and spend 20 minutes in nature without your phone.
+        Fresh air and a change of scenery work wonders for mental health.</string>
+
+    <string name="t8_title">Give a compliment.</string>
+    <string name="t8_short">Make someone else\'s day.</string>
+    <string name="t8_long">Give a sincere compliment to a colleague, friend, or family member.
+        Kind words improve the mood of not only those around you but also yourself.</string>
+
+    <string name="t9_title">Tidy up your desk.</string>
+    <string name="t9_short">Clean space, clear mind.</string>
+    <string name="t9_long">Spend 10 minutes cleaning your workspace. Physical order helps structure your thoughts and increases efficiency.</string>
+
+    <string name="t10_title">Master a new skill.</string>
+    <string name="t10_short">Micro-learning.</string>
+    <string name="t10_long">Watch a tutorial or read an article about something you\'ve always wanted to try.</string>
+
+    <string name="t11_title">Meditate for 5 minutes.</string>
+    <string name="t11_short">Just breathe.</string>
+    <string name="t11_long">Dedicate 5 minutes to complete silence, focusing only on your breath.
+        This reduces stress levels and teaches you to control your attention.</string>
+
+    <string name="t12_title">Be proactive.</string>
+    <string name="t12_short">Do something without being asked.</string>
+    <string name="t12_long">Do something useful that you weren\'t asked to do but obviously needs to be done.
+        Going beyond your duties distinguishes a leader.</string>
+
+    <string name="t13_title">Check your finances.</string>
+    <string name="t13_short">Budget control.</string>
+    <string name="t13_long">Spend 15 minutes reviewing your expenses over the last few days.
+        Conscious handling of money is the first step to financial freedom.</string>
+
+    <string name="t14_title">Listen, don\'t just wait for your turn to speak.</string>
+    <string name="t14_short">Practice active listening.</string>
+    <string name="t14_long">In a conversation, try to fully understand the other person without interrupting or thinking about your reply. This will improve relationships and empathy.</string>
+
+    <string name="t15_title">Cut out sugar.</string>
+    <string name="t15_short">A day without sweets.</string>
+    <string name="t15_long">Try to spend one day completely without added sugar.
+        You\'ll be surprised how much clearer your head feels and how lighter your body feels.</string>
+
+    <string name="t16_title">Clean up your phone.</string>
+    <string name="t16_short">Delete unused apps.</string>
+    <string name="t16_long">Delete apps you haven\'t used in over a month and clean up your gallery.
+        Digital minimalism saves time and battery.</string>
+
+    <string name="t17_title">Step out of your comfort zone.</string>
+    <string name="t17_short">Do what scares you.</string>
+    <string name="t17_long">Take a small action you usually avoid. Growth begins where comfort ends.</string>
+
+    <string name="t18_title">Write a letter to your future self.</string>
+    <string name="t18_short">Record your current thoughts.</string>
+    <string name="t18_long">Write a note or letter to yourself a year from now. Describe your current goals, fears, and dreams.
+        It will be interesting to assess your progress in a year.</string>
+
+    <string name="t19_title">Visualize success.</string>
+    <string name="t19_short">Imagine your perfect day.</string>
+    <string name="t19_long">Close your eyes and visualize your perfect day 5 years from now in detail.
+        What do you see? Where are you? This will help you understand your true desires.</string>
+
+    <string name="t20_title">Drink more water.</string>
+    <string name="t20_short">Hydrate your body.</string>
+    <string name="t20_long">Today, drink one more glass of plain water than usual. Water improves metabolism, skin condition, and brain function.</string>
+
+    <string name="t21_title">Forgive a grudge.</string>
+    <string name="t21_short">Let go of the heavy burden.</string>
+    <string name="t21_long">Mentally or out loud, forgive the person who wronged you. Forgiveness is not for them; it\'s for you — it frees up your energy for creation.</string>
+
+    <string name="t22_title">Do your morning exercises.</string>
+    <string name="t22_short">Wake up your body.</string>
+    <string name="t22_long">Instead of hitting the snooze button, get up and do a light warm-up.
+        This will kickstart your metabolism and fill you with energy in the morning.</string>
+
+    <string name="t23_title">Disconnect from work on time.</string>
+    <string name="t23_short">Personal time.</string>
+    <string name="t23_long">At a set time, turn off your computer and don\'t check work email until morning.
+        The ability to rest is as important as the ability to work.</string>
+
+    <string name="t24_title">Explore a new work-related topic.</string>
+    <string name="t24_short">Professional development.</string>
+    <string name="t24_long">Spend 30 minutes studying a related topic or a new tool in your profession. Investments in knowledge pay off the fastest.</string>
+
+    <string name="t25_title">Eat a healthy breakfast.</string>
+    <string name="t25_short">Fuel for your brain.</string>
+    <string name="t25_long">Prepare a balanced breakfast: complex carbohydrates and protein.
+        This will provide energy until lunch without sharp sugar spikes.</string>
+
+    <string name="t26_title">Help a stranger.</string>
+    <string name="t26_short">Do a good deed.</string>
+    <string name="t26_long">Hold the door, give directions, or give up your seat. Selfless help boosts self-esteem and makes the world around you kinder.</string>
+
+    <string name="t27_title">Review your goals.</string>
+    <string name="t27_short">Course correction.</string>
+    <string name="t27_long">Look at the goals you set at the beginning of the month/year. Are you moving towards them? If not, do they need adjustment?</string>
+
+    <string name="t28_title">Master the Pomodoro technique.</string>
+    <string name="t28_short">Work with a timer.</string>
+    <string name="t28_long">Try working for 25 minutes without distractions, then rest for 5 minutes. This is the best way to fight procrastination.</string>
+
+    <string name="t29_title">Monthly reflection</string>
+    <string name="t29_short">Review progress</string>
+    <string name="t29_long">Reflect on how you feel after 28 days.</string>
+
+    <string name="t30_title">Summarize your day.</string>
+    <string name="t30_short">Evening reflection.</string>
+    <string name="t30_long">In the evening, write down what went well today and what could have been done better. Analysis is the key to continuous improvement.</string>
+</resources>
